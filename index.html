@@ -4,16 +4,98 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="O0X6IDZpkPZKJwlE-VzNA4blwdyfoL1DNwK1g92L5UU" />
-  <title>Luigi Montanino | Avvocato e Ricercatore</title>
-  <meta name="description" content="Sito ufficiale dell'Avv. Luigi Montanino. Studio legale a Roccarainola (NA), assistenza e difesa in diritto penale, ricerca indipendente in epistemologia e logica applicata." />
+  <title>Luigi Montanino | Avvocato, Ricercatore e Autore</title>
+  <meta name="description" content="Sito ufficiale di Luigi Montanino: attività forense, ricerca indipendente e libri." />
   <style>
     :root { --bg:#f4efe9; --panel:#fffdfb; --text:#1a1715; --muted:#5d5652; --accent:#6e4030; --accent-soft:#ead7cf; --line:#e7dcd4; --shadow:0 14px 34px rgba(32,22,17,.07); }
-    * { box-sizing:border-box; } body { margin:0; font-family:Georgia,"Times New Roman",serif; background:radial-gradient(circle at top,rgba(110,64,48,.12),transparent 28%),linear-gradient(to bottom,var(--bg),#f0e8e2); color:var(--text); line-height:1.7; } a { color:inherit; text-decoration:none; } .container { max-width:1100px; margin:0 auto; padding:0 20px; } header { padding:72px 0 44px; } .hero { display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center; } .eyebrow { display:inline-block; margin-bottom:18px; color:var(--muted); font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; } h1 { margin:0; font-size:clamp(2.8rem,5.2vw,5rem); line-height:.95; letter-spacing:-.06em; font-weight:600; } .subtitle { margin-top:20px; max-width:640px; color:var(--muted); font-size:1.12rem; } .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; } .btn { display:inline-block; padding:14px 20px; border-radius:999px; border:1px solid var(--line); font-size:.96rem; transition:.2s ease; } .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); box-shadow:var(--shadow); } .btn:hover { transform:translateY(-1px); } .mini-card { background:var(--panel); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:26px; } .mini-card h2 { margin:0 0 10px; font-size:1.7rem; } .mini-card p,.mini-card a { margin:0; color:var(--muted); line-height:1.7; } .mini-card a,footer a { color:var(--accent); text-decoration:underline; } .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; margin-top:40px; } .panel { background:var(--panel); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:28px; } .tag { display:inline-block; padding:6px 10px; border-radius:999px; background:var(--accent-soft); color:var(--accent); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; font-weight:600; } .panel h3 { margin:18px 0 14px; font-size:clamp(1.6rem,2.5vw,2.2rem); } .panel p { margin:0 0 18px; color:var(--muted); line-height:1.8; } footer { margin-top:40px; padding:28px 20px 42px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.88rem; } @media (max-width:820px) { .hero { grid-template-columns:1fr; } }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Georgia,"Times New Roman",serif; background:radial-gradient(circle at top,rgba(110,64,48,.12),transparent 28%),linear-gradient(to bottom,var(--bg),#f0e8e2); color:var(--text); line-height:1.7; }
+    a { color:inherit; text-decoration:none; }
+    .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+    header { padding:48px 0 42px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:18px; padding-bottom:22px; border-bottom:1px solid var(--line); }
+    .brand { font-weight:600; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; color:var(--muted); }
+    nav a:hover { color:var(--accent); }
+    .hero { display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center; padding-top:48px; }
+    .eyebrow { margin-bottom:18px; color:var(--muted); font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2.8rem,5.2vw,5rem); line-height:.95; letter-spacing:-.06em; font-weight:600; }
+    .subtitle { max-width:680px; margin-top:20px; color:var(--muted); font-size:1.12rem; }
+    .mini-card,.panel { background:var(--panel); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:28px; }
+    .mini-card h2 { margin:0 0 10px; font-size:1.7rem; }
+    .mini-card p,.panel p { color:var(--muted); line-height:1.8; }
+    .mini-card a,.footer-link { color:var(--accent); text-decoration:underline; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn { display:inline-block; padding:13px 19px; border:1px solid var(--line); border-radius:999px; transition:transform .2s ease; }
+    .btn:hover { transform:translateY(-1px); }
+    .btn.primary { color:#fff; background:var(--accent); border-color:var(--accent); box-shadow:var(--shadow); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; margin:36px 0 42px; }
+    .tag { display:inline-block; padding:6px 10px; border-radius:999px; color:var(--accent); background:var(--accent-soft); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
+    .panel h2 { margin:18px 0 12px; font-size:1.65rem; }
+    footer { padding:28px 20px 42px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.88rem; }
+    @media (max-width:820px) { .hero { grid-template-columns:1fr; } .topbar { align-items:flex-start; flex-direction:column; } }
   </style>
 </head>
 <body>
-  <header><div class="container"><div class="hero"><div><div class="eyebrow">Diritto • Epistemologia • Logica</div><h1>Luigi Montanino</h1><p class="subtitle">Avvocato iscritto al Foro di Nola e ricercatore indipendente in epistemologia formale. Coniugo il rigore della pratica forense con l’analisi critica della razionalità, della giustificazione e della struttura dell’argomentazione.</p><div class="actions"><a class="btn primary" href="avvocato.html">Profilo avvocato</a><a class="btn" href="ricerca.html">Profilo ricercatore</a></div></div><aside class="mini-card"><h2>In breve</h2><p>Studio del diritto penale e ricerca indipendente in epistemologia, logica applicata e struttura dell’argomentazione.</p><p style="margin-top:16px;"><a href="mailto:luigimontanino77@gmail.com">luigimontanino77@gmail.com</a></p><p style="margin-top:10px;"><a href="https://www.facebook.com/share/1EaF6q5VBs/" target="_blank" rel="noopener">Facebook</a></p><p style="margin-top:10px;"><a href="https://hq.ssrn.com/Participant.cfm?rectype=edit&amp;partid=13178168&amp;perinf=y" target="_blank" rel="noopener">SSRN</a></p><p style="margin-top:10px;"><a href="https://www.linkedin.com/in/luigi-montanino-aa108b2b4" target="_blank" rel="noopener">LinkedIn</a></p></aside></div></div></header>
-  <main><div class="container"><div class="grid"><article class="panel"><span class="tag">Professione</span><h3>Profilo avvocato</h3><p>Assistenza, consulenza e difesa in ambito civile e penale, con attenzione alla tutela dei diritti del cliente e alla gestione delle dinamiche processuali.</p><a class="btn primary" href="avvocato.html">Scopri di più</a></article><article class="panel"><span class="tag">Ricerca</span><h3>Profilo ricercatore</h3><p>Studio della razionalità per agenti finiti, tempo logico, incertezza epistemica, giustificazione e logica applicata alla teoria del diritto.</p><a class="btn" href="ricerca.html">Scopri di più</a></article></div></div></main>
-  <footer><div class="container">© 2026 Luigi Montanino — <a href="https://philpeople.org/profiles/luigi-montanino" target="_blank" rel="noopener">PhilPapers</a> · <a href="https://orcid.org/0009-0004-8967-9846" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.facebook.com/share/1EaF6q5VBs/" target="_blank" rel="noopener">Facebook</a> · <a href="https://hq.ssrn.com/Participant.cfm?rectype=edit&amp;partid=13178168&amp;perinf=y" target="_blank" rel="noopener">SSRN</a> · <a href="https://www.linkedin.com/in/luigi-montanino-aa108b2b4" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">Luigi Montanino</div>
+        <nav aria-label="Navigazione principale">
+          <a href="index.html">Home</a>
+          <a href="avvocato.html">Avvocato</a>
+          <a href="ricerca.html">Ricerca</a>
+          <a href="libri.html">Libri</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Diritto · Epistemologia · Logica · Libri</div>
+          <h1>Luigi Montanino</h1>
+          <p class="subtitle">Avvocato iscritto al Foro di Nola e ricercatore indipendente in epistemologia formale. Coniugo il rigore della pratica forense con l’analisi critica della razionalità, della giustificazione e della struttura dell’argomentazione. In questa pagina trovi anche i miei libri.</p>
+          <div class="actions">
+            <a class="btn primary" href="avvocato.html">Profilo avvocato</a>
+            <a class="btn" href="ricerca.html">Profilo ricercatore</a>
+            <a class="btn" href="libri.html">I miei libri</a>
+          </div>
+        </div>
+        <aside class="mini-card">
+          <h2>In breve</h2>
+          <p>Studio del diritto penale e ricerca indipendente in epistemologia, logica applicata e struttura dell’argomentazione.</p>
+          <p><a href="mailto:luigimontanino77@gmail.com">luigimontanino77@gmail.com</a></p>
+          <p><a href="https://www.facebook.com/share/1EaF6q5VBs/" target="_blank" rel="noopener">Facebook</a></p>
+          <p><a href="https://hq.ssrn.com/Participant.cfm?rectype=edit&amp;partid=13178168&amp;perinf=y" target="_blank" rel="noopener">SSRN</a></p>
+          <p><a href="https://www.linkedin.com/in/luigi-montanino-aa108b2b4" target="_blank" rel="noopener">LinkedIn</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="grid">
+        <article class="panel">
+          <span class="tag">Professione</span>
+          <h2>Profilo avvocato</h2>
+          <p>Assistenza, consulenza e difesa in ambito civile e penale, con attenzione alla tutela dei diritti del cliente e alla gestione delle dinamiche processuali.</p>
+          <a class="btn primary" href="avvocato.html">Scopri di più</a>
+        </article>
+        <article class="panel">
+          <span class="tag">Ricerca</span>
+          <h2>Profilo ricercatore</h2>
+          <p>Studio della razionalità per agenti finiti, del tempo logico, dell’incertezza epistemica, della giustificazione e della logica applicata alla teoria del diritto.</p>
+          <a class="btn" href="ricerca.html">Scopri di più</a>
+        </article>
+        <article class="panel">
+          <span class="tag">Pubblicazioni</span>
+          <h2>Libri</h2>
+          <p>Una nuova sezione dedicata ai libri che pubblico. Scopri la pubblicazione disponibile e visita Amazon per maggiori informazioni.</p>
+          <a class="btn" href="libri.html">Vai alla pagina libri</a>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="container">© 2026 Luigi Montanino — <a class="footer-link" href="https://philpeople.org/profiles/luigi-montanino" target="_blank" rel="noopener">PhilPapers</a> · <a class="footer-link" href="https://orcid.org/0009-0004-8967-9846" target="_blank" rel="noopener">ORCID</a> · <a class="footer-link" href="https://www.facebook.com/share/1EaF6q5VBs/" target="_blank" rel="noopener">Facebook</a> · <a class="footer-link" href="https://hq.ssrn.com/Participant.cfm?rectype=edit&amp;partid=13178168&amp;perinf=y" target="_blank" rel="noopener">SSRN</a> · <a class="footer-link" href="https://www.linkedin.com/in/luigi-montanino-aa108b2b4" target="_blank" rel="noopener">LinkedIn</a></div>
+  </footer>
 </body>
 </html>

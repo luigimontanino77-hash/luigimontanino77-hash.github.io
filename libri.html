@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libri | Luigi Montanino</title>
+  <meta name="description" content="I libri pubblicati da Luigi Montanino." />
+  <style>
+    :root { --bg:#f4efe9; --panel:#fffdfb; --text:#1a1715; --muted:#5d5652; --accent:#6e4030; --accent-soft:#ead7cf; --line:#e7dcd4; --shadow:0 14px 34px rgba(32,22,17,.07); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Georgia,"Times New Roman",serif; background:linear-gradient(to bottom,var(--bg),#f0e8e2); color:var(--text); line-height:1.7; }
+    a { color:inherit; text-decoration:none; }
+    .container { max-width:980px; margin:0 auto; padding:0 20px; }
+    header { padding:42px 0 20px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:18px; padding-bottom:22px; border-bottom:1px solid var(--line); }
+    .brand { font-weight:600; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; color:var(--muted); }
+    nav a:hover { color:var(--accent); }
+    .hero { padding:48px 0 12px; }
+    .eyebrow { color:var(--muted); font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:12px 0; font-size:clamp(2.7rem,6vw,4.5rem); line-height:1; letter-spacing:-.05em; }
+    .lead { max-width:720px; color:var(--muted); font-size:1.08rem; }
+    .card { margin:28px 0 42px; padding:30px; background:var(--panel); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+    .tag { display:inline-block; padding:6px 10px; border-radius:999px; color:var(--accent); background:var(--accent-soft); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
+    h2 { margin:18px 0 10px; font-size:1.8rem; }
+    .card p { color:var(--muted); }
+    .btn { display:inline-block; margin-top:12px; padding:13px 19px; border-radius:999px; background:var(--accent); color:#fff; box-shadow:var(--shadow); }
+    footer { padding:28px 20px 42px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.88rem; }
+    footer a { color:var(--accent); text-decoration:underline; }
+    @media (max-width:700px) { .topbar { align-items:flex-start; flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">Luigi Montanino</div>
+        <nav aria-label="Navigazione principale">
+          <a href="index.html">Home</a>
+          <a href="avvocato.html">Avvocato</a>
+          <a href="ricerca.html">Ricerca</a>
+          <a href="libri.html" aria-current="page">Libri</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <div class="eyebrow">Pubblicazioni</div>
+        <h1>Libri</h1>
+        <p class="lead">In questa pagina raccolgo i libri che pubblico. La sezione è pronta per essere aggiornata con nuove uscite.</p>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <article class="card">
+      <span class="tag">Disponibile su Amazon</span>
+      <h2>La mia nuova pubblicazione</h2>
+      <p>Scopri la mia nuova pubblicazione e consulta la pagina Amazon per i dettagli e l’acquisto.</p>
+      <a class="btn" href="https://amzn.eu/d/019vMkjk" target="_blank" rel="noopener noreferrer">Scopri il libro su Amazon</a>
+    </article>
+  </main>
+  <footer>
+    <div class="container">© 2026 Luigi Montanino — <a href="https://philpeople.org/profiles/luigi-montanino" target="_blank" rel="noopener">PhilPeople</a> · <a href="https://orcid.org/0009-0004-8967-9846" target="_blank" rel="noopener">ORCID</a> · <a href="index.html">Home</a></div>
+  </footer>
+</body>
+</html>
